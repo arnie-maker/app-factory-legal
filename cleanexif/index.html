@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanExif — Privacy Policy & Support</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --emerald: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Pretendard", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 40px 20px 80px;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.14);
+      color: var(--emerald);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .lang-toggle button {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 13px;
+      margin-left: 6px;
+    }
+    .lang-toggle button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 30px; font-weight: 800; margin-bottom: 10px; letter-spacing: -0.6px; }
+    h2 { font-size: 19px; font-weight: 700; margin-bottom: 10px; color: #fff; }
+    p, li { color: #cbd5e1; font-size: 15px; margin-bottom: 10px; }
+    ul { padding-left: 20px; margin-bottom: 10px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 36px; }
+    [data-lang="ko"] { display: none; }
+    body.ko [data-lang="en"] { display: none; }
+    body.ko [data-lang="ko"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">🛡️ CleanExif</div>
+      <div class="lang-toggle">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-ko" onclick="setLang('ko')">한국어</button>
+      </div>
+    </div>
+
+    <!-- ENGLISH -->
+    <div data-lang="en">
+      <div class="pill">✓ 100% On-Device · Zero Personal Data Collected</div>
+      <h1>Privacy Policy & Customer Support</h1>
+      <p style="margin-bottom: 28px;">Last Updated: December 17, 2026</p>
+
+      <div class="card">
+        <h2>1. Zero Data Collection Guarantee</h2>
+        <p>CleanExif processes every photo <strong>100% locally on your iPhone or iPad</strong>. We do not operate any photo-processing server, and we never upload, collect, store, view, or sell your photos, GPS coordinates, or camera EXIF metadata.</p>
+        <ul>
+          <li>Works completely offline (including in Airplane Mode).</li>
+          <li>No account registration, email, or login is required.</li>
+          <li>No third-party advertising trackers.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Device Permissions</h2>
+        <p><strong>Photo Library Access:</strong> Requested solely so you can choose photos to inspect locally and save newly cleaned, metadata-free copies back to your Photo Library.</p>
+        <p><strong>Address Lookup (System Geocoder):</strong> When a selected photo embeds GPS coordinates, iOS system geocoding may translate those coordinates into an approximate street/city label on your screen so you can verify what location is exposed.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. In-App Purchases & Subscriptions</h2>
+        <p>All payments and trials are processed directly by Apple via the App Store. We use RevenueCat strictly to validate anonymous App Store purchase receipts and restore your Pro entitlement across devices.</p>
+        <p>Terms of Use: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple Standard End User License Agreement (EULA)</a></p>
+      </div>
+
+      <div class="card" id="support">
+        <h2>4. Support & Contact</h2>
+        <p>Need help restoring purchases or have feedback for new privacy tools?</p>
+        <p>Email us anytime: <a href="mailto:arnie@pnzfas.com">arnie@pnzfas.com</a></p>
+      </div>
+    </div>
+
+    <!-- KOREAN -->
+    <div data-lang="ko">
+      <div class="pill">✓ 100% 기기 내 오프라인 처리 · 서버 수집 데이터 0건</div>
+      <h1>개인정보처리방침 및 고객지원</h1>
+      <p style="margin-bottom: 28px;">최종 업데이트: 2026년 12월 17일</p>
+
+      <div class="card">
+        <h2>1. 서버 수집 및 업로드 제로(0) 원칙</h2>
+        <p>클린엑시프(CleanExif)는 모든 사진 검사와 메타데이터 삭제를 <strong>사용자의 아이폰/아이패드 기기 내부에서만 100% 오프라인으로 처리</strong>합니다. 개발자는 어떠한 이미지 서버도 운영하지 않으며, 사용자의 사진·GPS 위치 좌표·촬영 정보를 외부로 전송하거나 수집·저장하지 않습니다.</p>
+        <ul>
+          <li>비행기 모드(인터넷 차단 상태)에서도 모든 기능이 작동합니다.</li>
+          <li>회원가입이나 로그인이 전혀 필요하지 않습니다.</li>
+          <li>외부 광고 추적 SDK를 포함하지 않습니다.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. 기기 권한 사용 안내</h2>
+        <p><strong>사진 보관함 권한:</strong> 사용자가 직접 선택한 사진의 EXIF/GPS 정보를 기기 내에서 확인하고, 메타데이터가 제거된 깨끗한 사본을 사진첩에 저장하기 위해서만 사용됩니다.</p>
+      </div>
+
+      <div class="card">
+        <h2>3. 인앱 결제 및 이용약관</h2>
+        <p>모든 정기 구독 및 평생권 결제는 Apple App Store 결제 시스템을 통해 처리되며, 익명 구매 영수증 검증 및 구매 복원 처리를 위해서만 RevenueCat SDK를 사용합니다.</p>
+        <p>이용약관: <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Apple 표준 최종 사용자 사용권 계약 (Standard EULA)</a></p>
+      </div>
+
+      <div class="card">
+        <h2>4. 고객지원 및 문의</h2>
+        <p>구매 복원 문의나 기능 제안이 있으시면 언제든 아래 이메일로 연락해 주세요.</p>
+        <p>이메일: <a href="mailto:arnie@pnzfas.com">arnie@pnzfas.com</a></p>
+      </div>
+    </div>
+
+    <div class="footer">© 2026 CleanExif. Built with 100% On-Device Privacy.</div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.body.classList.toggle('ko', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('ko')) {
+      setLang('ko');
+    }
+  </script>
+</body>
+</html>
